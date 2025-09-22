@@ -27,6 +27,7 @@ show running-config
 # View Interface Status
 show ip interface brief
 
+
 # Exit Configuration Mode
 exit
 ```
